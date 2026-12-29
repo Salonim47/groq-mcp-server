@@ -1,0 +1,29 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Backup files
+*_backup*.py
+*before_lesson*.py
+*course13_completed*.py
+
+# Logs
+*.log
+
+# Local MCP configuration
+.mcp.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
