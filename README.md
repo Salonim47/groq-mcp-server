@@ -67,6 +67,9 @@ A beginner-friendly Python Model Context Protocol (MCP) server developed while c
 \- spring\_workshop\_agenda
 
 
+\### default 
+[![M8ven Score](https://m8ven.ai/badge/mcp/salonim47-groq-mcp-server-2yjgff?v=fb95fe7fcd1adb7a292542285b6c8108)](https://m8ven.ai/mcp/salonim47-groq-mcp-server-2yjgff?s=readme)
+
 
 \### Prompt
 
